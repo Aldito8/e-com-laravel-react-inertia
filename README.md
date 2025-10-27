@@ -54,6 +54,7 @@ cd e-com-laravel-react-inertia
 Installing Project
 ```bash
 composer install
+npm install
 ```
 
 Create environment file
